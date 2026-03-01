@@ -1,0 +1,5 @@
+{
+  "name": "Reescritor Inteligente de Mensajes",
+  "description": "Este agente reescribe mensajes escritos por el usuario en distintos tonos (profesional, amable, directo y empático), manteniendo el significado original pero mejorando la forma de comunicación. Está diseñado para ayudar a redactar mensajes más claros y adecuados según el contexto.",
+  "requestFramePermissions": []
+}
